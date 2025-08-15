@@ -1,0 +1,63 @@
+# ---- .NET / Visual Studio / Rider standard ignore ----
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[xX]64/
+[xX]86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# JetBrains Rider / ReSharper
+.idea/
+# Rider module files
+*.sln.iml
+riderModule.iml
+# ReSharper caches
+_ReSharper.Caches/
+*_ReSharper*/
+
+# Test results, coverage, benchmarks
+[Tt]est[Rr]esults*/
+*.coverage
+*.coveragexml
+coverage*/
+BenchmarkDotNet.Artifacts/
+
+# NuGet
+# (If using packages folder; recommended is global-packages outside repo)
+packages/
+!packages/build/
+*.nupkg
+*.snupkg
+.nuget/NuGet.Config
+.nuget/packages.config
+
+# Logs
+*.log
+
+# Publish outputs
+publish/
+
+# OS / tooling
+.DS_Store
+Thumbs.db
+
+# VS Code settings (optional)
+.vscode/
+
+# Rider / IntelliJ additional
+*.iml
+
+# Others
+*.swp
+*.tmp

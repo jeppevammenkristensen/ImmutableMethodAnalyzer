@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImmutableMethodAnalyzer", "ImmutableMethodAnalyzer\ImmutableMethodAnalyzer\ImmutableMethodAnalyzer.csproj", "{15B96EBB-BC4D-44AF-8FD0-E0BEE6B673E7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImmutableMethodAnalyzer.Sample", "ImmutableMethodAnalyzer\ImmutableMethodAnalyzer.Sample\ImmutableMethodAnalyzer.Sample.csproj", "{40D28239-E21A-4045-8F16-29EC9D10B24A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImmutableMethodAnalyzer.Tests", "ImmutableMethodAnalyzer\ImmutableMethodAnalyzer.Tests\ImmutableMethodAnalyzer.Tests.csproj", "{1E50DC01-CB58-4C50-A201-3261CCEB731A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{15B96EBB-BC4D-44AF-8FD0-E0BEE6B673E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15B96EBB-BC4D-44AF-8FD0-E0BEE6B673E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15B96EBB-BC4D-44AF-8FD0-E0BEE6B673E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15B96EBB-BC4D-44AF-8FD0-E0BEE6B673E7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{40D28239-E21A-4045-8F16-29EC9D10B24A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40D28239-E21A-4045-8F16-29EC9D10B24A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40D28239-E21A-4045-8F16-29EC9D10B24A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40D28239-E21A-4045-8F16-29EC9D10B24A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E50DC01-CB58-4C50-A201-3261CCEB731A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E50DC01-CB58-4C50-A201-3261CCEB731A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E50DC01-CB58-4C50-A201-3261CCEB731A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E50DC01-CB58-4C50-A201-3261CCEB731A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
