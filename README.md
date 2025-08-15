@@ -1,0 +1,3 @@
+# ImmutableMethodAnalyzer
+
+Description will come... :)
